@@ -1,4 +1,4 @@
-# 📊 # 2014 Sales Performance Dashboard (Excel)
+# 📊 2014 Sales Performance Dashboard (Excel)
 
 ## Business Problem
 Turn raw 2014 sales data into a tool that shows totals and what drives them.
